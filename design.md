@@ -1,0 +1,2 @@
+I want to create a Python program as a preliminary step for a React app.
+The purpose of this program is to generate a sudoku grid, and given a difficulty level, remove a set number of squares that retain the unique solution.
